@@ -1,3 +1,0 @@
-$ prettier --check "src/**/*.{ts,json}" "cucumber.json"
-Checking formatting...
-All matched files use Prettier code style!

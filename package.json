@@ -7,16 +7,19 @@
     "packages/*"
   ],
   "scripts": {
+    "setup": "mise install",
     "build": "turbo run build",
     "test": "turbo run test",
     "sample": "turbo run sample",
     "typecheck": "turbo run typecheck",
     "lint": "turbo run lint",
+    "deps:outdated": "bun outdated --recursive",
+    "deps:update": "bun update --latest --recursive && bun install && bun run format",
     "format": "prettier --write \"**/*.{ts,tsx,json,css,html,md}\""
   },
   "devDependencies": {
-    "prettier": "^3.6.2",
-    "turbo": "^2.5.8",
-    "typescript": "^7.0.0"
+    "prettier": "^3.10.3",
+    "turbo": "^2.11.17",
+    "typescript": "^7.1.2"
   }
 }
