@@ -1,0 +1,28 @@
+{
+  "name": "@repo/core",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./basePage": "./src/basePage.ts",
+    "./config": "./src/config.ts",
+    "./fixtures": "./src/fixtures.ts",
+    "./logger": "./src/logger.ts",
+    "./reporting": "./src/reporting.ts"
+  },
+  "scripts": {
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "lint": "prettier --check \"src/**/*.ts\""
+  },
+  "dependencies": {
+    "@playwright/test": "^1.66.1",
+    "dotenv": "^18.0.10",
+    "playwright": "^1.66.1"
+  },
+  "devDependencies": {
+    "@repo/tsconfig": "*",
+    "@types/node": "^26.6.12",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2"
+  }
+}

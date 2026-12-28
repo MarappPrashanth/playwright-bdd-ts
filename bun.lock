@@ -10,10 +10,9 @@
         "typescript": "^7.1.2",
       },
     },
-    "apps/e2e": {
-      "name": "@repo/e2e",
+    "packages/core": {
+      "name": "@repo/core",
       "dependencies": {
-        "@cucumber/cucumber": "^13.3.0",
         "@playwright/test": "^1.66.1",
         "dotenv": "^18.0.10",
         "playwright": "^1.66.1",
@@ -28,6 +27,22 @@
     "packages/tsconfig": {
       "name": "@repo/tsconfig",
       "version": "0.0.0",
+    },
+    "packages/web-test": {
+      "name": "@repo/web-test",
+      "dependencies": {
+        "@cucumber/cucumber": "^13.3.0",
+        "@playwright/test": "^1.66.1",
+        "@repo/core": "*",
+        "dotenv": "^18.0.10",
+        "playwright": "^1.66.1",
+      },
+      "devDependencies": {
+        "@repo/tsconfig": "*",
+        "@types/node": "^26.6.12",
+        "prettier": "^3.10.3",
+        "typescript": "^7.1.2",
+      },
     },
   },
   "packages": {
@@ -65,9 +80,11 @@
 
     "@playwright/test": ["@playwright/test@1.66.1", "", { "dependencies": { "playwright": "1.66.1" }, "bin": { "playwright": "cli.js" } }, "sha512-JDVkFvGJAOGyod8pCw6ts/Xz/IWaL0zo9VFLMRwZhrHocq2jEohmLJo1urZBTISHj2OGodaJX9y+O5Jpi85TgA=="],
 
-    "@repo/e2e": ["@repo/e2e@workspace:apps/e2e"],
+    "@repo/core": ["@repo/core@workspace:packages/core"],
 
     "@repo/tsconfig": ["@repo/tsconfig@workspace:packages/tsconfig"],
+
+    "@repo/web-test": ["@repo/web-test@workspace:packages/web-test"],
 
     "@teppeis/multimaps": ["@teppeis/multimaps@3.0.0", "", {}, "sha512-ID7fosbc50TbT0MK0EG12O+gAP3W3Aa/Pz4DaTtQtEvlc9Odaqi0de+xuZ7Li2GtK4HzEX7IuRWS/JmZLksR3Q=="],
 

@@ -1,5 +1,5 @@
 {
-  "name": "@repo/e2e",
+  "name": "@repo/web-test",
   "private": true,
   "type": "module",
   "scripts": {
@@ -12,6 +12,7 @@
   "dependencies": {
     "@cucumber/cucumber": "^13.3.0",
     "@playwright/test": "^1.66.1",
+    "@repo/core": "*",
     "dotenv": "^18.0.10",
     "playwright": "^1.66.1"
   },

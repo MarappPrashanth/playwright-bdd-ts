@@ -1,4 +1,5 @@
 import { Page } from "playwright";
+import { logger } from "./logger";
 
 export default class basePage {
   protected page: Page;
@@ -8,7 +9,7 @@ export default class basePage {
 
   async enter(object: any, data: string) {
     await this.getLocator(object).fill(data, object["actionOptions"]);
-    console.log(`entered value in ${this.getLocatorDescription(object)}`);
+    logger.info(`entered value in ${this.getLocatorDescription(object)}`);
   }
 
   async click(object: any, roleFlag = false) {
@@ -17,7 +18,7 @@ export default class basePage {
     } else {
       await this.getLocatorByRole(object).click(object["actionOptions"]);
     }
-    console.log(`entered value in ${this.getLocatorDescription(object)}`);
+    logger.info(`entered value in ${this.getLocatorDescription(object)}`);
   }
 
   async scroll() {}

@@ -1,6 +1,6 @@
 import { Page } from "playwright";
 import LoginPageLocators from "../locators/loginPageLocators.json" with { type: "json" };
-import basePage from "./basePage";
+import basePage from "@repo/core/basePage";
 
 export default class loginPage extends basePage {
   constructor(page: Page) {
