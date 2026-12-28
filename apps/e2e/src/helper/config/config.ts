@@ -12,7 +12,6 @@ export const firefoxBrowserOptions: LaunchOptions = {
 export const chromeBrowserOptions: LaunchOptions = {
   slowMo: 500,
   headless: process.env.HEADLESS === "false",
-  devtools: false,
   channel: "chrome",
   args: ["--start-maximized", "--disable-dev-shm-usage", "--no-sandbox"],
 };

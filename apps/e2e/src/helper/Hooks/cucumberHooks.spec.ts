@@ -33,7 +33,6 @@ let browser: Browser;
 let bCtx: BrowserContext;
 let page: Page;
 
-
 BeforeAll(async function () {
   loadEnv();
   switch (process.env.BROWSER) {
@@ -59,9 +58,15 @@ Before(async function () {
 });
 
 After(async function () {
-  await page.close();
-  await bCtx.close();
-  await browser.close();
+  if (page) {
+    await page.close();
+  }
+  if (bCtx) {
+    await bCtx.close();
+  }
+  if (browser) {
+    await browser.close();
+  }
 });
 
 AfterAll(async function () {});

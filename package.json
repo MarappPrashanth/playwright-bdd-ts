@@ -1,28 +1,22 @@
 {
-  "name": "shine",
-  "version": "1.0.2",
-  "description": "Playwright Automation Framework with BDD",
-  "main": "index.js",
-  "scripts": {
-    "test": "cucumber-js test",
-    "sample":"cucumber-js --env=dev",
-    "format": "prettier --write \"**/*.{ts,tsx,css,html}\" "
-  },
-  "keywords": [
-    "PM",
-    "AF"
+  "name": "playwright-bdd-ts",
+  "private": true,
+  "packageManager": "bun@1.5.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
   ],
-  "author": "Prashanth Marappa",
-  "license": "ISC",
+  "scripts": {
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "sample": "turbo run sample",
+    "typecheck": "turbo run typecheck",
+    "lint": "turbo run lint",
+    "format": "prettier --write \"**/*.{ts,tsx,json,css,html,md}\""
+  },
   "devDependencies": {
-    "@cucumber/cucumber": "^10.7.0",
-    "@playwright/test": "^1.44.0",
-    "cucumber-html-reporter": "^7.1.1",
-    "dotenv": "^16.4.5",
-    "playwright": "^1.44.0",
-    "ts-node": "^10.9.2",
-    "type": "module",
-    "typescript": "^5.4.5"
+    "prettier": "^3.6.2",
+    "turbo": "^2.5.8",
+    "typescript": "^7.0.0"
   }
-
 }
